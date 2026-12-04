@@ -1,218 +1,55 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
-    "title": "Junior Managers Program | Controlling Area Timisoara",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
+    "title": "Junior Tax Consultant",
+    "company": "ACCACE SRL",
     "location": [
-      "Timișoara",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
-      "Contabilitate managerială",
-      "Analiză financiară"
+      "Fiscalitate",
+      "Consultanță economică"
     ],
-    "matchPercentage": 92,
-    "reason": "Program junior în controlling, aliniat direct cu contabilitate managerială și analiză financiară."
+    "matchPercentage": 85,
+    "reason": "Consultanță fiscală pentru studenți/proaspăt absolvenți, potrivită direct cu competențele de fiscalitate și consultanță."
   },
   {
-    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
-    "title": "Contabil junior — birou Oradea",
-    "company": "GAMINVEST SRL",
+    "url": "https://talentstream.ro/joburi/analist-financiar",
+    "title": "Financial Analyst",
+    "company": "TALENT STREAM SRL",
     "location": [
-      "Oradea",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T00:57:52.244Z",
+    "date": "2026-12-03T17:59:32.036Z",
     "status": "scraped",
     "tags": [
-      "Contabilitate financiară",
-      "Fiscalitate"
+      "Analiză financiară",
+      "Previziuni financiare"
     ],
-    "matchPercentage": 90,
-    "reason": "Rol de contabil junior cu responsabilități contabile și fiscale direct relevante."
+    "matchPercentage": 85,
+    "reason": "Analist financiar pe bugete, prognoze și performanță, potrivire directă cu analiza financiară."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
-    "title": "junior contabil - otopeni",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Otopeni",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:08:26.097Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate financiară",
-      "Analiză economică"
-    ],
-    "matchPercentage": 88,
-    "reason": "Poziție junior de contabilitate, potrivită direct pentru competențe contabile și economice."
-  },
-  {
-    "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
-    "title": "Market Research Executive",
+    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
+    "title": "Statistician, Data Scientist",
     "company": "MERCURY SERVICE SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T22:04:12.444Z",
+    "date": "2026-12-03T17:59:32.052Z",
     "status": "scraped",
     "tags": [
-      "Cercetare de marketing",
-      "Statistică aplicată"
-    ],
-    "matchPercentage": 88,
-    "reason": "Rol entry-level în cercetare de marketing, cu sarcini directe de analiză, studii de piață și interpretare a datelor."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant--FO-Kondor_REQ0926_0037461",
-    "title": "Associate Business Consultant, FO Kondor",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
-    "status": "scraped",
-    "tags": [
-      "piețe financiare",
-      "sisteme informatice"
+      "Statistică aplicată",
+      "Business analytics"
     ],
     "matchPercentage": 85,
-    "reason": "Consultant pentru piețe de capital și sisteme financiare, destinat absolvenților recente, potrivire directă."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant-BO_REQ0926_0037460",
-    "title": "Associate Business Consultant BO",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
-    "status": "scraped",
-    "tags": [
-      "contabilitate",
-      "piețe financiare"
-    ],
-    "matchPercentage": 84,
-    "reason": "Consultant pe operațiuni bancare, decontări și contabilitate, pentru absolvenți recente, potrivire directă."
-  },
-  {
-    "url": "https://multijobs.ro/job/controller-financiar-analitic-pentru-rapoarte-de-productie/3226",
-    "title": "Controller financiar analitic pentru rapoarte de producție",
-    "company": "ARTIFEX SRL",
-    "location": [
-      "Focșani",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T00:53:56Z",
-    "status": "scraped",
-    "tags": [
-      "Controlling",
-      "Analiză financiară"
-    ],
-    "matchPercentage": 83,
-    "reason": "Rol de controller financiar analitic aliniat direct cu analiza financiară și raportarea de business."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Business-Consultant--Sophis_REQ0926_0037439",
-    "title": "Business Consultant, Sophis",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
-    "status": "scraped",
-    "tags": [
-      "piețe financiare",
-      "analiză financiară"
-    ],
-    "matchPercentage": 82,
-    "reason": "Consultant funcțional pe platformă de investiții și piețe financiare, nivel potrivit pentru absolvent."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3451351",
-    "title": "REFERENT DE SPECIALITATE FINANCIAR-CONTABILITATE",
-    "company": "EUROMASTER TYRE &amp; SERVICES ROMANIA S.A.",
-    "location": [
-      "Voluntari",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.496Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate",
-      "Finanțe"
-    ],
-    "matchPercentage": 80,
-    "reason": "Poziție financiar-contabilă de specialitate cu experiență sub 3 ani, potrivită pentru profilul de business."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3451348",
-    "title": "REFERENT DE SPECIALITATE FINANCIAR-CONTABILITATE",
-    "company": "EUROMASTER TYRE &amp; SERVICES ROMANIA S.A.",
-    "location": [
-      "Voluntari",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.496Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate",
-      "Finanțe"
-    ],
-    "matchPercentage": 80,
-    "reason": "Poziție financiar-contabilă de specialitate cu experiență sub 3 ani, potrivită pentru profilul de business."
-  },
-  {
-    "url": "https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/",
-    "title": "Chargé de Contrôle Opérationnel Permanent",
-    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T09:10:00.840Z",
-    "status": "scraped",
-    "tags": [
-      "Control financiar",
-      "Audit financiar"
-    ],
-    "matchPercentage": 80,
-    "reason": "Poziția de control operațional permanent se potrivește direct cu competențele de control, audit și analiză în domeniul financiar-bancar."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-pret-de-revenire-costuri-bucuresti",
-    "title": "Analist Preț Revenire / Costuri",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
-    "status": "scraped",
-    "tags": [
-      "Analiză financiară",
-      "Contabilitate managerială"
-    ],
-    "matchPercentage": 78,
-    "reason": "Analiza costurilor, bugetelor și raportarea financiară se potrivesc direct competențelor, iar nivelul pare adecvat."
+    "reason": "Rol de statistician/data scientist care folosește direct statistica aplicată și analiza de date în business."
   },
   {
     "url": "https://apply.workable.com/j/BBAE08F56C",
@@ -223,85 +60,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T03:34:20.275Z",
+    "date": "2026-12-03T17:59:32.049Z",
     "status": "scraped",
     "tags": [
-      "Business analytics",
-      "Sisteme informatice"
+      "business analytics",
+      "analiză de date"
     ],
-    "matchPercentage": 78,
-    "reason": "Rolul de Business Analyst se aliniază cu competențele de analiză de business și sisteme informatice, iar nivelul nu este indicat ca senior."
+    "matchPercentage": 82,
+    "reason": "Business Analyst foloseste direct analiza de business si sisteme informatice, nivel acceptabil."
   },
   {
-    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
-    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T00:53:15.674Z",
-    "status": "scraped",
-    "tags": [
-      "Marketing digital",
-      "Business analytics"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de analiză marketing digital și performanță, potrivit competențelor de business analytics și marketing la nivel mid."
-  },
-  {
-    "url": "https://apply.workable.com/j/53493DD9A2",
-    "title": "Contract Specialist",
-    "company": "NUVEI SERVICES ROMANIA S.R.L.",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T02:00:52.294Z",
-    "status": "scraped",
-    "tags": [
-      "Contracte comerciale",
-      "Dreptul afacerilor"
-    ],
-    "matchPercentage": 74,
-    "reason": "Rolul de Contract Specialist folosește direct competențe de contracte comerciale și dreptul afacerilor, iar nivelul nu este indicat ca senior."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-and-payroll-outsourcing-specialist",
-    "title": "HR and Payroll Outsourcing Specialist",
-    "company": "ACCACE SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T16:34:47.357Z",
-    "status": "scraped",
-    "tags": [
-      "Resurse umane",
-      "Contabilitate"
-    ],
-    "matchPercentage": 73,
-    "reason": "Specialist HR și payroll, cu activități relevante de administrare a resurselor umane și salarizare."
-  },
-  {
-    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8465541",
-    "title": "Product Owner / Project Management Internship Bucharest",
-    "company": "BEARINGPOINT SRL",
+    "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
+    "title": "Market Research Executive",
+    "company": "MERCURY SERVICE SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.494Z",
+    "date": "2026-12-03T17:59:32.052Z",
     "status": "scraped",
     "tags": [
-      "management",
-      "business analytics"
+      "cercetare de marketing",
+      "statistică aplicată"
     ],
-    "matchPercentage": 72,
-    "reason": "Internship de product owner/project management cu procese de business, Agile și coordonare, potrivire parțială bună."
+    "matchPercentage": 82,
+    "reason": "Cercetare de marketing cu analiză de date și studii de piață, direct relevantă competențelor."
   },
   {
     "url": "https://www.sostenia.ro/jobs/consultant-contabilitate-100",
@@ -312,156 +96,331 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.921Z",
+    "date": "2026-12-03T17:59:31.949Z",
     "status": "scraped",
     "tags": [
-      "Contabilitate",
-      "Fiscalitate"
+      "contabilitate",
+      "ERP"
     ],
-    "matchPercentage": 72,
-    "reason": "Consultanță contabilitate și implementare ERP relevantă direct, dar cere minimum 3 ani experiență specifică."
+    "matchPercentage": 80,
+    "reason": "Consultant contabilitate și ERP, folosește contabilitatea și sistemele informatice, cu experiență minimă de 3 ani, la nivel mid."
   },
   {
-    "url": "https://sostenia.ro/jobs/consultant-contabilitate-100",
-    "title": "Consultant Contabilitate",
-    "company": "SOSTENIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.527Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate",
-      "Fiscalitate"
-    ],
-    "matchPercentage": 72,
-    "reason": "Consultanță contabilitate și implementare ERP relevantă direct, dar cere minimum 3 ani experiență specifică."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bengaluru/Sales-Operations-Specialist_REQ0826_0037367",
-    "title": "Sales Operations Specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
-    "status": "scraped",
-    "tags": [
-      "CRM",
-      "Business analytics"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rolul de Sales Operations implică analiză, raportare și suport în procese comerciale, fiind relevant pentru profilul de business la nivel specialist."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-assistant",
-    "title": "HR Assistant",
-    "company": "ACCACE SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T16:34:47.358Z",
-    "status": "scraped",
-    "tags": [
-      "Resurse umane",
-      "Psihologia muncii"
-    ],
-    "matchPercentage": 72,
-    "reason": "Poziție entry-level în HR, cu implicare directă în recrutare și activități specifice resurselor umane."
-  },
-  {
-    "url": "https://careers.evolution.com/job/744000154654507/",
-    "title": "Talent Acquisition Specialist",
-    "company": "EVOLUTION PRODUCTS RO S.R.L.",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:56:30Z",
-    "status": "scraped",
-    "tags": [
-      "Resurse umane",
-      "Psihologia muncii"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de talent acquisition cu ciclu complet de recrutare, relevant pentru competențele HR și nivelul de intrare."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
-    "title": "Analist Date ESG",
+    "url": "https://cariere.carmistin.ro/jobs/analist-pret-de-revenire-costuri-bucuresti",
+    "title": "Analist Preț Revenire / Costuri",
     "company": "CARMISTIN AGRI S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "Excel",
-      "Business analytics"
+      "analiză financiară",
+      "costuri"
     ],
-    "matchPercentage": 70,
-    "reason": "Rolul implică analiză și raportare de date ESG, potrivit parțial competențelor de Excel și analiză de date."
+    "matchPercentage": 80,
+    "reason": "Analist costuri și preț de revenire, cu analiză financiară, bugete și raportare, potrivit contabilității manageriale."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/f9tE8zF21L",
-    "title": "Talent Acquisition Specialist - on site",
-    "company": "E-INFRA S.A.",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:58:18Z",
-    "status": "scraped",
-    "tags": [
-      "Resurse umane",
-      "Psihologia muncii"
-    ],
-    "matchPercentage": 70,
-    "reason": "Specialist în recrutare, nivel potrivit, cu activități directe de resurse umane și selecție de candidați."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027",
-    "title": "Software pricing specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
-    "status": "scraped",
-    "tags": [
-      "Analiză financiară",
-      "Business analytics"
-    ],
-    "matchPercentage": 66,
-    "reason": "Poziția implică definirea strategiilor de preț și colaborare cu finanțe și vânzări, fiind parțial relevantă pentru competențele de analiză financiară."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning",
-    "title": "Working Student in Sales Planning",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
+    "company": "GARMIN SERV SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.049Z",
     "status": "scraped",
     "tags": [
-      "Analiză de date",
-      "Previziuni"
+      "Business analytics",
+      "Statistică aplicată"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol de student în planificare și control vânzări care implică analiză de date și previziuni, parțial aliniat cu competențele de analiză financiară și business analytics."
+    "matchPercentage": 80,
+    "reason": "Data Scientist cu accent pe analiză statistică și date, potrivit competențelor tale cantitative."
+  },
+  {
+    "url": "https://harrison.ro/cariere/job/consultant-in-management-scim",
+    "title": "Consultant in management SCIM",
+    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.954Z",
+    "status": "scraped",
+    "tags": [
+      "Control financiar",
+      "Management general"
+    ],
+    "matchPercentage": 80,
+    "reason": "Consultanța în SCIM (sistem de control intern managerial) folosește direct controlul financiar și managementul general, iar nivelul nu este senior."
+  },
+  {
+    "url": "https://jobs.lever.co/qualysoft/99a1f553-f811-4ef9-bfad-c2a796a01b5c",
+    "title": "Data Business Analyst",
+    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.912Z",
+    "status": "scraped",
+    "tags": [
+      "Business analytics",
+      "Statistică aplicată"
+    ],
+    "matchPercentage": 78,
+    "reason": "Data Business Analyst pe cerințe și date de business, potrivire bună cu analiza de date."
+  },
+  {
+    "url": "https://www.vonconsulting.ro/ro/jobs/pim-administrator-coordinator-product-data-specialist",
+    "title": "PIM administrator/coordinator (Product Data Specialist)",
+    "company": "VON CONSULTING SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.876Z",
+    "status": "scraped",
+    "tags": [
+      "Business analytics",
+      "Excel"
+    ],
+    "matchPercentage": 75,
+    "reason": "Specialist date produs/PIM implică analiză de date, calitate a datelor și Excel, potrivit pentru nivel junior-mid."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3451351",
+    "title": "REFERENT DE SPECIALITATE FINANCIAR-CONTABILITATE",
+    "company": "EUROMASTER TYRE &amp; SERVICES ROMANIA S.A.",
+    "location": [
+      "Voluntari",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.844Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rol financiar-contabil entry-level, cu mai puțin de 3 ani experiență, în domeniul contabilității."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3451348",
+    "title": "REFERENT DE SPECIALITATE FINANCIAR-CONTABILITATE",
+    "company": "EUROMASTER TYRE &amp; SERVICES ROMANIA S.A.",
+    "location": [
+      "Voluntari",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.844Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rol financiar-contabil entry-level, cu mai puțin de 3 ani experiență, în domeniul contabilității."
+  },
+  {
+    "url": "https://srk.ro/cariere/consultat-software-economic-cluj-napoca",
+    "title": "Consultat Software Economic – Cluj Napoca",
+    "company": "SRK SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.086Z",
+    "status": "scraped",
+    "tags": [
+      "sisteme informatice",
+      "contabilitate"
+    ],
+    "matchPercentage": 75,
+    "reason": "Consultant software economic pentru implementarea soluțiilor de contabilitate și management, potrivit sistemelor informatice și contabilității."
+  },
+  {
+    "url": "https://baboon.ro/cariera-baboon/marketing-specialist",
+    "title": "MARKETING SPECIALIST",
+    "company": "BABOON SOFTWARE S.R.L.",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.996Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "e-business"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rol de marketing digital cu focus pe Meta/Google Ads, direct relevant competențelor de e-business și marketing digital."
+  },
+  {
+    "url": "https://talentstream.ro/joburi/contabil",
+    "title": "Contabil",
+    "company": "TALENT STREAM SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.036Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "analiză financiară"
+    ],
+    "matchPercentage": 75,
+    "reason": "Contabilitate în echipă financiară, direct relevantă competențelor de contabilitate și analiză financiară."
+  },
+  {
+    "url": "https://www.accace.ro/cariere/de-la-student-la-specialist-accace",
+    "title": "De la student la specialist Accace",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.033Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "audit"
+    ],
+    "matchPercentage": 72,
+    "reason": "Program Accace pentru studenti in contabilitate/fiscalitate/audit, domeniu si nivel potrivite."
+  },
+  {
+    "url": "https://cariere.expressoft.ro/jobs/6651271-business-analyst",
+    "title": "Business Analyst",
+    "company": "EXPRESSOFT TECHNOLOGY SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.929Z",
+    "status": "scraped",
+    "tags": [
+      "Business analytics",
+      "Sisteme informatice"
+    ],
+    "matchPercentage": 72,
+    "reason": "Business analyst pentru produse software, potrivire parțială cu business analytics și sisteme informatice."
+  },
+  {
+    "url": "https://digitaltrip.ro/posturi-disponibile/ppc-specialist",
+    "title": "Digital Trip caută PPC Specialist",
+    "company": "DIGITAL TRIP S.R.L.",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.036Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "e-business"
+    ],
+    "matchPercentage": 72,
+    "reason": "Sarcinile de optimizare Google și Facebook Ads folosesc direct competențele de marketing digital și e-business, la un nivel de specialist accesibil."
+  },
+  {
+    "url": "https://www.clickbrainiacs.ro/cariere/specialist-ppc",
+    "title": "Specialist PPC",
+    "company": "CLICKBRAINIACS MARKETING SOLUTIONS SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.024Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "analiza datelor"
+    ],
+    "matchPercentage": 72,
+    "reason": "Specialistul PPC folosește direct competențele de marketing digital și analiză a datelor, la nivel accesibil."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/business-development-assistant",
+    "title": "Business Development Assistant",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.033Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltarea afacerii",
+      "marketing"
+    ],
+    "matchPercentage": 70,
+    "reason": "Rol entry-level de business development, cu sarcini de dezvoltare a afacerii și analiză de piață, potrivit profilului economic."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.063Z",
+    "status": "scraped",
+    "tags": [
+      "consultanță economică",
+      "analiză financiară"
+    ],
+    "matchPercentage": 68,
+    "reason": "Consultant junior pentru fonduri europene foloseste analiza economica si elaborarea de proiecte, potrivire partiala de domeniu si nivel potrivit."
+  },
+  {
+    "url": "https://globalworker.ro/job/recruitment-specialist-international-staffing",
+    "title": "Recruitment Specialist – International Staffing",
+    "company": "GLOBALWORKER S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.037Z",
+    "status": "scraped",
+    "tags": [
+      "Resurse umane",
+      "Psihologia muncii"
+    ],
+    "matchPercentage": 66,
+    "reason": "Recruitment specialist în resurse umane, potrivire parțială, deși experiența de 2-4 ani este la limita superioară."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-and-payroll-outsourcing-specialist",
+    "title": "HR and Payroll Outsourcing Specialist",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
+    "status": "scraped",
+    "tags": [
+      "resurse umane",
+      "fiscalitate"
+    ],
+    "matchPercentage": 66,
+    "reason": "Rolul de outsourcing HR și payroll valorifică competențele de resurse umane și cunoștințele de fiscalitate/salarizare, la nivel de specialist."
   },
   {
     "url": "https://www.accace.ro/jobs/hr-specialist-in-bucuresti",
@@ -472,67 +431,97 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T16:34:47.358Z",
+    "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
-      "Resurse umane",
-      "Management HR"
+      "resurse umane",
+      "psihologia muncii"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol HR de nivel specialist, relevant pentru competențele de resurse umane, deși descrierea este destul de generală."
+    "matchPercentage": 66,
+    "reason": "Rolul generalist de HR folosește direct competențele de resurse umane și psihologia muncii, la nivel de specialist."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Payroll-Analyst_REQ0826_0037392",
-    "title": "Payroll Analyst",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
-      "București",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
+    "date": "2026-12-03T17:59:32.014Z",
+    "status": "scraped",
+    "tags": [
+      "analiză de date",
+      "Excel"
+    ],
+    "matchPercentage": 65,
+    "reason": "Analist de date ESG, parțial relevant prin analiza și validarea datelor, raportare și Excel."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-outsourcing-specialist",
+    "title": "HR Outsourcing Specialist",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
+    "status": "scraped",
+    "tags": [
+      "resurse umane"
+    ],
+    "matchPercentage": 65,
+    "reason": "Sarcinile de HR outsourcing se bazează direct pe competențele de management al resurselor umane, la un nivel potrivit."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-assistant",
+    "title": "HR Assistant",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
+    "status": "scraped",
+    "tags": [
+      "resurse umane",
+      "recrutare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Asistent HR entry-level cu implicare în recrutare, potrivit parțial domeniului HR."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-and-payroll-administration-specialist",
+    "title": "HR and Payroll Administration Specialist",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
       "resurse umane",
       "fiscalitate"
     ],
-    "matchPercentage": 62,
-    "reason": "Procesare de payroll EMEA cu aplicarea cunoștințelor de resurse umane, fiscalitate și contabilitate, la nivel adecvat."
+    "matchPercentage": 64,
+    "reason": "Administrarea HR și payroll se potrivește parțial cu competențele de resurse umane și fiscalitate, la nivel de specialist."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
-    "title": "Junior Technical Consultant, Kondor",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://www.accace.ro/jobs/payroll-specialist",
+    "title": "Payroll Specialist",
+    "company": "ACCACE SRL",
     "location": [
-      "București",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
+    "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
-      "sisteme informatice",
-      "informatică"
+      "resurse umane",
+      "fiscalitate"
     ],
-    "matchPercentage": 62,
-    "reason": "Consultant tehnic junior pentru implementare de sisteme financiare, parțial acoperit de competențele de sisteme informatice."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161771380-working-student-s4-master-data-rollouts",
-    "title": "Working Student -  S/4 Master Data Rollouts",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "Sisteme informatice",
-      "Prelucrare date"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol de student pe master data și migrare ERP, relevant pentru sisteme informatice în afaceri și prelucrarea datelor."
+    "matchPercentage": 63,
+    "reason": "Activitatea de payroll folosește competențe de resurse umane și fiscalitate, fără a indica un nivel senior."
   }
 ]
