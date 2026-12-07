@@ -1,59 +1,5 @@
 [
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5534/",
-    "title": "digital marketing intern",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:11:39.255Z",
-    "status": "scraped",
-    "tags": [
-      "Marketing digital",
-      "E-business"
-    ],
-    "matchPercentage": 92,
-    "reason": "Internship în marketing digital, potrivire directă cu competențele de marketing și e-business."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant--FO-Kondor_REQ0926_0037461",
-    "title": "Associate Business Consultant, FO Kondor",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
-    "status": "scraped",
-    "tags": [
-      "Piete financiare",
-      "Business analytics"
-    ],
-    "matchPercentage": 88,
-    "reason": "Post entry-level pentru absolvenți recenti, cu analiză de date și configurare de sisteme în domeniul piețelor de capital, direct relevant."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant-BO_REQ0926_0037460",
-    "title": "Associate Business Consultant BO",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate financiara",
-      "Analiza financiara"
-    ],
-    "matchPercentage": 86,
-    "reason": "Rol entry-level pentru absolvenți recenti în operațiuni bancare,contabilitate și decontări, folosind competențe financiar-contabile."
-  },
-  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
     "title": "Junior Managers Program | Controlling Area Timisoara",
     "company": "ROBERT BOSCH SRL",
@@ -62,32 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
-      "controlling",
-      "analiză financiară"
+      "Controlling",
+      "Analiză financiară"
     ],
-    "matchPercentage": 85,
-    "reason": "Program junior în controlling care implică analiză financiară, KPI și luarea deciziilor bazate pe date, direct pe competențele tale financiare."
-  },
-  {
-    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
-    "title": "Contabil junior — birou Oradea",
-    "company": "GAMINVEST SRL",
-    "location": [
-      "Oradea",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:04:21.985Z",
-    "status": "scraped",
-    "tags": [
-      "contabilitate",
-      "fiscalitate"
-    ],
-    "matchPercentage": 82,
-    "reason": "Contabil junior cu înregistrări, reconcilieri, declarații fiscale, direct pe competențele de contabilitate și fiscalitate."
+    "matchPercentage": 88,
+    "reason": "Program junior in controlling/finante, folosind direct analiza financiara, KPI si luarea deciziilor bazate pe date."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
@@ -98,49 +26,68 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:11:39.255Z",
+    "date": "2026-12-06T15:12:52.165Z",
     "status": "scraped",
     "tags": [
-      "contabilitate",
-      "raportare financiară"
+      "Contabilitate",
+      "Fiscalitate"
     ],
-    "matchPercentage": 80,
-    "reason": "Post junior de contabil care valorifică contabilitatea de bază și raportarea financiară la nivel potrivit de început."
+    "matchPercentage": 88,
+    "reason": "Post junior de contabilitate care aplica direct contabilitatea de baza si notiunile fiscale."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155728469-working-student-controlling-area",
-    "title": "Working Student - Controlling area",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
+    "title": "Contabil junior — birou Oradea",
+    "company": "GAMINVEST SRL",
     "location": [
-      "România"
+      "Oradea",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:05:04.064Z",
     "status": "scraped",
     "tags": [
-      "Control financiar",
-      "Previziuni financiare"
+      "Contabilitate",
+      "Fiscalitate"
     ],
-    "matchPercentage": 73,
-    "reason": "Controlling cu colectare de date, planificare P&L, bugetare și analize, folosind direct competențe de control financiar și previziune."
+    "matchPercentage": 88,
+    "reason": "Contabil junior cu inregistrari, reconcilieri si raportari fiscale, potrivit pregatirii contabile."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Business-Consultant--Sophis_REQ0926_0037439",
-    "title": "Business Consultant, Sophis",
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant-BO_REQ0926_0037460",
+    "title": "Associate Business Consultant BO",
     "company": "FINASTRA ROMANIA S.R.L.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
+    "date": "2026-12-06T15:31:44.359Z",
     "status": "scraped",
     "tags": [
-      "Piete financiare",
-      "Business analytics"
+      "Contabilitate",
+      "Analiză financiară"
     ],
-    "matchPercentage": 72,
-    "reason": "Consultant funcțional în managementul investițiilor, relevant pentru piețele financiare și analiza de business, dar nivelul nu e explicit entry-level."
+    "matchPercentage": 80,
+    "reason": "Poziție associate pentru absolvenți recenți în consultanță back office, cu activități de settlement/contabilitate relevante direct pentru profilul tău."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant--FO-Kondor_REQ0926_0037461",
+    "title": "Associate Business Consultant, FO Kondor",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "Piețe financiare",
+      "Analiză financiară"
+    ],
+    "matchPercentage": 76,
+    "reason": "Poziție associate pentru absolvenți recenți în consultanță financiară (front office/capital markets), potrivită cu analiza financiară și piețe financiare."
   },
   {
     "url": "https://multijobs.ro/job/controller-financiar-analitic-pentru-rapoarte-de-productie/3226",
@@ -151,30 +98,101 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:00:18Z",
+    "date": "2026-12-06T15:00:18Z",
     "status": "scraped",
     "tags": [
-      "Control financiar",
+      "Contabilitate",
       "Analiză financiară"
     ],
     "matchPercentage": 72,
-    "reason": "Rol de controlling financiar analitic potrivit competențelor de analiză financiară și raportare; nivelul nu este explicit senior."
+    "reason": "Controller financiar analitic pentru rapoarte de producție se aliniază cu contabilitate/analiză financiară și raportare; nivelul nu e explicit senior, dar trebuie confirmat (descriere limitată)."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157150270-working-student-product-controlling",
-    "title": "Working Student Product Controlling",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149617139-working-student-digitalization-team",
+    "title": "Working Student - Digitalization Team",
     "company": "ROBERT BOSCH SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:28:18.525Z",
     "status": "scraped",
     "tags": [
-      "Control financiar",
-      "Analiza financiara"
+      "business analytics",
+      "prelucrare date"
     ],
-    "matchPercentage": 70,
-    "reason": "Suport în controlling de produs cu raportare și analize financiare, relevant pentru control financiar la nivel de working student."
+    "matchPercentage": 66,
+    "reason": "Extractie si analiza de date cu SQL, rapoarte si dashboarduri operationale, relevant pentru business analytics si prelucrare de date, la nivel de student."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Business-Consultant--Sophis_REQ0926_0037439",
+    "title": "Business Consultant, Sophis",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "analiza financiara",
+      "business analytics"
+    ],
+    "matchPercentage": 65,
+    "reason": "Consultant functional care face puntea intre cerintele de business ale clientilor si o platforma de investitii, relevant pentru analiza pietelor financiare si business analytics, dar descrierea sugereaza un nivel peste entry."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
+    "title": "Junior Technical Consultant, Kondor",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "sisteme informatice",
+      "analiza financiara"
+    ],
+    "matchPercentage": 62,
+    "reason": "Rol junior de consultant tehnic care implica configurare de sisteme si baze de date pentru solutii financiare, potrivit partial pentru competentele de business analytics/sisteme informatice si analiza pietelor financiare."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst",
+    "title": "Working Student - Data Integration Analyst",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.524Z",
+    "status": "scraped",
+    "tags": [
+      "business analytics",
+      "calitatea datelor"
+    ],
+    "matchPercentage": 60,
+    "reason": "Analist de integrare date cu mentinerea calitatii datelor, relevant partial pentru business analytics si prelucrare de date, la nivel de student."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team",
+    "title": "Working Student in Planning Team",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.524Z",
+    "status": "scraped",
+    "tags": [
+      "analiza datelor",
+      "planning"
+    ],
+    "matchPercentage": 60,
+    "reason": "Rol de student in echipa de planning cu activitati analitice si administrative, potrivire partiala cu analiza si prelucrarea datelor."
   }
 ]
