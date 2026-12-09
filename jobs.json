@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
-    "title": "Junior Managers Program | Controlling Area Timisoara",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
-    "status": "scraped",
-    "tags": [
-      "Contabilitate managerială",
-      "Control financiar"
-    ],
-    "matchPercentage": 95,
-    "reason": "Program junior în zona de controlling, potrivit direct pentru competențe de contabilitate managerială, analiză și raportare financiară."
-  },
-  {
     "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
     "title": "Contabil junior — birou Oradea",
     "company": "GAMINVEST SRL",
@@ -26,32 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:13:59.635Z",
+    "date": "2026-12-08T17:33:50.523Z",
     "status": "scraped",
     "tags": [
       "Contabilitate",
       "Fiscalitate"
     ],
-    "matchPercentage": 92,
-    "reason": "Contabil junior cu sarcini de contabilitate primară și raportări fiscale, potrivire directă."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling",
-    "title": "Working student- Financial Controlling",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
-    "status": "scraped",
-    "tags": [
-      "Control financiar",
-      "Analiză financiară"
-    ],
-    "matchPercentage": 90,
-    "reason": "Poziție de working student în controlling financiar, cu sarcini de raportare și analiză direct relevante pentru finanțe-contabilitate."
+    "matchPercentage": 96,
+    "reason": "Poziție de contabil junior cu activități clare de contabilitate primară, raportare și fiscalitate."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
@@ -62,14 +26,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:23:45.182Z",
+    "date": "2026-12-08T17:37:56.043Z",
     "status": "scraped",
     "tags": [
       "Contabilitate",
       "Fiscalitate"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție junior de contabilitate, aliniată direct cu competențele contabile și fiscale."
+    "matchPercentage": 95,
+    "reason": "Poziție de contabil junior potrivită pentru început de carieră, cu sarcini direct de contabilitate."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
+    "title": "Junior Managers Program | Controlling Area Timisoara",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "Control financiar",
+      "Analiză financiară"
+    ],
+    "matchPercentage": 92,
+    "reason": "Program de juniori în controlling financiar, cu sarcini direct aliniate analizei financiare și contabilității manageriale."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling",
+    "title": "Working student- Financial Controlling",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "Control financiar",
+      "Analiză financiară"
+    ],
+    "matchPercentage": 86,
+    "reason": "Rolul de working student în controlling financiar se potrivește direct cu competențe de analiză financiară, raportare și control."
   },
   {
     "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant--FO-Kondor_REQ0926_0037461",
@@ -80,14 +80,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T19:02:28.194Z",
+    "date": "2026-12-08T18:04:36.532Z",
     "status": "scraped",
     "tags": [
       "Piețe financiare",
       "Analiză financiară"
     ],
-    "matchPercentage": 86,
-    "reason": "Rol Associate pentru absolvenți, cu activități de consultanță și analiză în piețe de capital potrivite profilului financiar-business."
+    "matchPercentage": 84,
+    "reason": "Rol de Associate pentru absolvenți, cu activități de analiză și implementare în piețe de capital care se potrivesc direct cu finanțe și analiză financiară."
   },
   {
     "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant-BO_REQ0926_0037460",
@@ -98,14 +98,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T19:02:28.194Z",
+    "date": "2026-12-08T18:04:36.532Z",
     "status": "scraped",
     "tags": [
       "Contabilitate",
-      "Control financiar"
+      "Piețe financiare"
     ],
     "matchPercentage": 82,
-    "reason": "Rol Associate pentru absolvenți, axat pe procese back-office, decontare și contabilitate în instituții financiare."
+    "reason": "Rol de Associate pentru absolvenți, axat pe procese back-office, decontare și contabilitate în piețe de capital, potrivit profilului financiar-contabil."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning",
@@ -116,67 +116,138 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "Analiză financiară",
-      "Prelucrare date"
+      "Previziuni financiare",
+      "Excel"
     ],
-    "matchPercentage": 78,
-    "reason": "Working student în sales planning cu analiză de volume, prețuri și forecast, relevant pentru analiză financiară și business."
+    "matchPercentage": 82,
+    "reason": "Rolul de working student în sales planning implică analiză, planificare volum/preț și forecast, ceea ce se potrivește bine cu competențele de analiză și previziune."
   },
   {
-    "url": "https://multijobs.ro/job/controller-financiar-analitic-pentru-rapoarte-de-productie/3226",
-    "title": "Controller financiar analitic pentru rapoarte de producție",
-    "company": "ARTIFEX SRL",
+    "url": "https://www.randstad.ro/locuri-de-munca/hr-specialist-payroll-admin_ploiesti_5551/",
+    "title": "hr specialist - payroll &amp; admin",
+    "company": "RANDSTAD ROMANIA SRL",
     "location": [
-      "Focșani",
+      "Ploiești",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:06:20Z",
+    "date": "2026-12-08T17:37:56.043Z",
     "status": "scraped",
     "tags": [
-      "Control financiar",
-      "Analiză financiară"
+      "HR",
+      "Administrare personal"
     ],
     "matchPercentage": 78,
-    "reason": "Rol de controller financiar analitic aliniat cu analiza financiară și raportarea, dar nivelul de experiență nu este clar specificat."
+    "reason": "Rol HR (payroll & admin) potrivit nivelului; folosește administrare personal și legislația muncii."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist",
-    "title": "Corporate Communication and PR Specialist",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/f9tE8zF21L",
+    "title": "Talent Acquisition Specialist - on site",
+    "company": "E-INFRA S.A.",
     "location": [
-      "București",
+      "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T18:02:04Z",
     "status": "scraped",
     "tags": [
-      "Marketing",
-      "Comunicare"
+      "HR",
+      "Recrutare"
     ],
-    "matchPercentage": 68,
-    "reason": "Poziție de comunicare corporativă/PR cu componente de business, parțial potrivită pentru profil de marketing/comunicare."
+    "matchPercentage": 75,
+    "reason": "Recrutare (Talent Acquisition) entry/mid posibil; folosește HR și procese de recrutare."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152910009-intermediate-data-scientist-for-e-mobility-cloud-solutions",
-    "title": "Intermediate Data Scientist for (e-)Mobility Cloud Solutions",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165990035-working-student-data-management-reporting",
+    "title": "Working Student Data Management &amp; Reporting",
     "company": "ROBERT BOSCH SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "Statistică aplicată",
-      "Business analytics"
+      "Excel",
+      "Prelucrare date"
     ],
-    "matchPercentage": 62,
-    "reason": "Data Scientist nivel intermediar, potrivire parțială prin statistică aplicată și analiză de date."
+    "matchPercentage": 74,
+    "reason": "Rolul de working student în raportare și management de date folosește direct Excel și prelucrarea datelor de business, la nivel potrivit pentru student."
+  },
+  {
+    "url": "https://careers.evolution.com/job/744000154654507/",
+    "title": "Talent Acquisition Specialist",
+    "company": "EVOLUTION PRODUCTS RO S.R.L.",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T18:01:02Z",
+    "status": "scraped",
+    "tags": [
+      "HR",
+      "Recrutare"
+    ],
+    "matchPercentage": 74,
+    "reason": "Rol de Talent Acquisition Specialist aliniat HR/recrutare; nivel compatibil."
+  },
+  {
+    "url": "https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887",
+    "title": "Commercial Assistant",
+    "company": "METRO CASH &amp; CARRY ROMANIA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:33:12.629Z",
+    "status": "scraped",
+    "tags": [
+      "Comercial",
+      "Administrare afaceri"
+    ],
+    "matchPercentage": 72,
+    "reason": "Asistent comercial în distribuție; poate implica suport operațiuni comerciale, dar descrierea e vagă."
+  },
+  {
+    "url": "https://cariere.auchan.ro/job/manager-departamente-comerciale-stagiar-310920",
+    "title": "Manager departamente comerciale stagiar",
+    "company": "AUCHAN ROMÂNIA SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:36:32.326Z",
+    "status": "scraped",
+    "tags": [
+      "Management operațional",
+      "Leadership"
+    ],
+    "matchPercentage": 66,
+    "reason": "Este poziție de stagiar în management comercial retail, parțial relevantă pentru competențe de management operațional, dar mai puțin orientată pe analiză de business."
+  },
+  {
+    "url": "https://cariere.auchan.ro/job/manager-departamente-comerciale-stagiar-582316",
+    "title": "Manager Departamente Comerciale Stagiar",
+    "company": "AUCHAN ROMÂNIA SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:36:32.326Z",
+    "status": "scraped",
+    "tags": [
+      "Management operațional",
+      "Leadership"
+    ],
+    "matchPercentage": 66,
+    "reason": "Este poziție de stagiar în management comercial retail, parțial relevantă pentru competențe de management operațional, dar mai puțin orientată pe analiză de business."
   }
 ]
